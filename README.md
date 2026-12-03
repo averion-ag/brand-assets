@@ -12,3 +12,4 @@ Served via GitHub Pages: `https://averion-ag.github.io/brand-assets/<path>`
 |---|---|---|
 | `email/averion-logo-email.png` | 360x79 | Averion wordmark, displayed at 180px |
 | `email/toweb-logo-email.png` | 240x41 | toweb wordmark (navy, no TM), displayed at 120px |
+| `email/toweb-icon-email.png` | 208x107 | toweb icon (navy), displayed at 104px, toweb-only signature |
